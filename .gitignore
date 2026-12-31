@@ -1,0 +1,35 @@
+# Generated website
+/public/
+/index.html
+
+# Internal project documents
+/SITE_HANDOFF.md
+
+# Local development utilities
+/tree.py
+/tree.txt
+/.snapshots/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
