@@ -17,6 +17,65 @@ dialog{border:0;margin:0;background:var(--paper);width:100%;height:100%;max-widt
 @media print{header,footer,button,.work,.essays,.hero{display:none!important}body[data-page=cv] main{padding:0;width:100%}.cvrow{display:grid;break-inside:avoid;padding:10px 0}.cvrow p,.cvrow small{font-size:11pt}.cvrow h3{font-size:15pt}.cvrow div+div{margin-top:7px}.cvrow .label{font-size:10pt}body{background:white}.cvrow a{text-decoration:none}}
 @page{size:A4;margin:15mm}
 @media print{body{font-size:11pt;line-height:1.35}body[data-page=cv] .heading{padding-bottom:9px}body[data-page=cv] h2{font-size:31pt}.cvrow{padding:9px 0;grid-template-columns:18% 79%}.cvrow p{margin-top:3px}.cvrow h3{font-size:14pt}.cvrow p:has(a[href="#work"]){display:none}.cvrow .label{margin:0}.cvrow div+div{margin-top:9px}}
+
+
+.work summary{grid-template-columns:128px minmax(0,1fr) 22px;gap:25px;padding:24px 0}
+.work .fig{padding:0;background:none}
+.work h3{font:30px/1.14 G,serif}
+.work .desc,.work time,.topic{font:16px/1.3 R,sans-serif;color:#51655f;letter-spacing:0;text-transform:none}
+.work .topic{margin:6px 0}
+.work time{display:block;white-space:nowrap}
+.work .titleline{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:5px}
+.work summary p,.work .detail{font:18px/1.46 S,serif;color:#344e48;text-wrap:pretty}
+.work .detail{margin-left:153px;padding-left:18px;border-left:4px solid #d0e3db}
+.work .desc{margin-bottom:9px}
+#proof{margin:20px 0 0;color:#51655f;font:16px/1.5 R,system-ui,sans-serif}
+
+
+
+@media(max-width:720px){.work summary{grid-template-columns:70px minmax(0,1fr) 14px;gap:11px;padding:19px 0}.work h3{font-size:24px}.work .desc,.work time,.topic{font-size:14px}.work summary p,.work .detail{font-size:16px}.work .detail{margin-left:0}.work .fig{margin-top:6px}}
+
+.links a:after,.textlink:after{content:none}
+.links a,.more,.textlink,.filters button,.langs button:not([lang]),.cvonly button,nav,.contact{font:16px/1.35 R,sans-serif}
+.links a:hover,.textlink:hover,.contact a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero p,.poem p,#empty{font:18px/1.5 S,serif}
+.poem{grid-template-columns:128px minmax(0,1fr) auto;gap:25px;padding:24px 0;border-bottom:1px solid var(--line)}
+.poem .fig{display:block;background:none;padding:0 26px}
+.poem .titleline{display:flex;align-items:baseline;gap:6px 15px;flex-wrap:wrap;justify-content:space-between}
+.poem h3{font:30px/1.14 G,serif}
+.poem h3 span{font-size:.7em;letter-spacing:0;margin-left:6px}
+.poem p{margin-top:0;color:#344e48}
+.poem time,.work .label,.sub{display:block;font:16px/1.35 R,sans-serif;letter-spacing:0;text-transform:none;color:#51655f}
+.poem .topic{margin:6px 0}
+.poem .titleline{position:relative}.langs{align-self:end;padding-bottom:2px}
+.langs button[lang]{font-size:16px}
+.contact{display:flex;gap:8px 26px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line);color:var(--red)}
+.cvrow{grid-template-columns:21% minmax(0,1fr);gap:3%;padding:23px 0}
+.cvrow h3,.cvrow h4{font:27px/1.16 G,serif;letter-spacing:-.01em;margin:0}
+.cvrow h3{color:#365b52}
+.cvrow h4{font-size:24px}
+.cvrow p{font:18px/1.5 S,serif;margin:0;color:#263f3b;max-width:75ch;text-wrap:pretty}
+.cvrow .sub{margin:5px 0 7px}
+.cvrow article+article{margin-top:20px}
+@media(max-width:720px){.hero p,.poem p,.cvrow p{font-size:16px}nav,.links a,.more,.filters button,.contact,.cvonly button{font-size:14px}.poem{grid-template-columns:70px 1fr;gap:10px 11px}.poem .fig{padding:0 8px;align-self:start}.poem h3{font-size:24px}.poem h3 span{margin:6px 0 0}.poem time,.sub{font-size:14px}.langs{grid-column:2}.cvrow{display:block;padding:18px 0}.cvrow h3{margin-bottom:10px;font-size:26px}.cvrow h4{font-size:22px}.cvonly .heading{gap:6px;flex-wrap:wrap}.contact a{overflow-wrap:anywhere}}
+@media print{@page{size:A4;margin:13mm 15mm}body[data-page=cv] main{max-width:none;width:100%}.contact{font-size:10pt;padding:7pt 0}.cvrow{display:grid;grid-template-columns:20% 77%;gap:3%;padding:5.5pt 0}.cvrow h3{font-size:14pt;margin:0}.cvrow h4{font-size:13pt}.cvrow p{font-size:10.5pt;line-height:1.30;max-width:none}.cvrow .sub{font-size:10pt;margin:2pt 0 3pt}.cvrow article+article{margin-top:6pt}.cvonly .heading{padding-bottom:5pt!important}}
+
+.cvprojects article{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 16px}
+.cvprojects article h4{font-size:28px;color:#12342e}
+.cvprojects article .sub{margin:0 0 0 auto;text-align:right;color:#526960}
+.cvprojects article p{flex:1 0 100%;max-width:100%}
+.cvprojects article+article{margin-top:24px}
+@media screen and (max-width:1000px){
+.cvprojects article{display:block}
+.cvprojects article h4{font-size:26px}
+.cvprojects article .sub{text-align:left;margin:3px 0 8px;font-size:15px}
+}
+@media print{
+.cvprojects article{gap:3pt 7pt}
+.cvprojects article h4{font-size:14pt}
+.cvprojects article .sub{font-size:9.8pt}
+.cvprojects article+article{margin-top:10pt}
+}
 </style>
 <body data-page="home"><header><a class="brand" href="#home" aria-label="Jincan Li home">@ICON@<span>Jincan Li</span></a>
 <nav><a href="#home" aria-current="page">Home</a><a href="#work">Work</a><a href="#essays">Essays</a><a href="#cv">CV</a></nav></header>
@@ -25,31 +84,19 @@ dialog{border:0;margin:0;background:var(--paper);width:100%;height:100%;max-widt
 <p>I’m a second-year undergraduate at <a href="https://www.hkust-gz.edu.cn/">HKUST(GZ)</a> in Guangzhou. My interests include statistical learning and decision-making under uncertainty. Lately, I’ve been exploring how to evaluate AI agents.</p>
 <div class="links"><a href="#cv">View CV</a><a href="https://github.com/Jincan-LI-HUB">GitHub</a><a href="mailto:jli843@connect.hkust-gz.edu.cn">Email</a></div></div>@ART@</section>
 <section class="work">
-<div class="heading"><h2><span class="homeonly">Selected work</span><span class="workonly">Work</span></h2><a href="#work" class="more homeonly">All projects</a><span class="workonly label">2025 / 2026</span></div>
-<details><summary><div class="fig">@T0@</div><div><div class="tag">Course project · Discrete mathematics</div><h3>Logic Circuit Synthesis</h3><p>Building smaller circuits from truth tables while meeting delay targets.</p></div><time>Fall 2026</time><span class="plus"></span></summary>
-<div class="detail">I developed a procedure for rewriting four-input subcircuits and tested how the search budget affected the result. Across 50 public cases, my solver reduced total weighted area by about 9.6% against our Stage 1 baseline. The team integrated my procedure into its final solver, which reduced area by 22.6% and met all 50 delay targets in both runs.<br><a class="textlink" href="https://github.com/Jincan-LI-HUB/Logic-Circuit-Synthesis-Portfolio">Project repository</a></div></details>
-<details><summary><div class="fig">@T1@</div><div><div class="tag">Course project · Applied statistics</div><h3>Wealth Concentration</h3><p>Exploring the distribution of wealth among 2,640 billionaires.</p></div><time>Spring 2026</time><span class="plus"></span></summary>
-<div class="detail">I used bootstrap estimates and multivariable regression to study demographic and socioeconomic patterns within this sample. The sample covers billionaires, so its distribution describes the upper tail rather than the population as a whole.<br><a class="textlink" href="https://github.com/Jincan-LI-HUB/Applied-Statistics-Final-Project">Project repository</a></div></details>
-<details><summary><div class="fig">@T2@</div><div><div class="tag">Competition · Mathematical modeling</div><h3>Inferring the Audience Vote</h3><p>What can an elimination order tell us about votes we never see?</p></div><time>2026 MCM</time><span class="plus"></span></summary>
-<div class="detail">Our team studied how different voting rules affect elimination outcomes in Problem C. I worked on the technical report, interpreting the simulations and explaining why several different vote distributions can fit the same outcome.<br><a class="textlink" href="https://github.com/charles65536/model2026-2">Team repository</a></div></details>
-<details class="workonly"><summary><div class="fig">@T3@</div><div><div class="tag">Competition · Team lead</div><h3>Integer Selection on Graphs</h3><p>Graph representations and heuristics for an integer selection problem.</p></div><time>Oct 2025</time><span class="plus"></span></summary>
-<div class="detail">I led a four-person team and coordinated the technical report for HKUST(GZ)’s inaugural mathematical modeling competition. Our team placed first in the junior division.<br><a class="textlink" href="https://github.com/Jincan-LI-HUB/HKUST-GZ-1st-MCM-Junior-Group-">Team repository</a></div></details>
-</section>
+<div class="heading"><h2><span class="homeonly">Selected Work</span><span class="workonly">Work</span></h2><a href="#work" class="more homeonly">All projects</a><span class="workonly label">2025–2026</span></div>
+<details><summary><div class="fig" aria-hidden="true">@T0@</div><div><div class="titleline"><h3>Logic Circuit Synthesis</h3><time>Fall 2026</time></div><div class="topic">Algorithms</div><p>Building smaller circuits from truth tables while meeting delay targets.</p></div><span class="plus"></span></summary><div class="detail"><div class="desc">Course project · Discrete mathematics · Fall 2026</div>I developed a procedure for rewriting four-input subcircuits and tested how the search budget affected the result. Across 50 public cases, my solver reduced total weighted area by about 9.6% against our Stage 1 baseline. The team integrated my procedure into its final solver, which reduced area by 22.6% and met all 50 delay targets in both runs.<br><a class="textlink" href="https://github.com/Jincan-LI-HUB/Logic-Circuit-Synthesis-Portfolio">Project repository</a></div></details>
+<details><summary><div class="fig" aria-hidden="true">@T1@</div><div><div class="titleline"><h3>Wealth Concentration</h3><time>Spring 2026</time></div><div class="topic">Statistics</div><p>Exploring the distribution of wealth among 2,640 billionaires.</p></div><span class="plus"></span></summary><div class="detail"><div class="desc">Course project · Applied statistics · Spring 2026</div>I used bootstrap estimates and multivariable regression to study demographic and socioeconomic patterns within this sample. The sample covers billionaires, so its distribution describes the upper tail rather than the population as a whole.<br><a class="textlink" href="https://github.com/Jincan-LI-HUB/Applied-Statistics-Final-Project">Project repository</a></div></details>
+<details><summary><div class="fig" aria-hidden="true">@T2@</div><div><div class="titleline"><h3>Inferring the Audience Vote</h3><time>2026 MCM</time></div><div class="topic">Modeling</div><p>What can an elimination order tell us about votes we never see?</p></div><span class="plus"></span></summary><div class="detail"><div class="desc">Competition · Mathematical modeling · 2026 MCM</div>Our team studied how different voting rules affect elimination outcomes in Problem C. I worked on the technical report, interpreting the simulations and explaining why several different vote distributions can fit the same outcome.<br><a class="textlink" href="https://github.com/charles65536/model2026-2">Team repository</a></div></details>
+<details class="workonly"><summary><div class="fig" aria-hidden="true">@T3@</div><div><div class="titleline"><h3>Integer Selection on Graphs</h3><time>Oct 2025</time></div><div class="topic">Algorithms</div><p>Graph representations and heuristics for an integer selection problem.</p></div><span class="plus"></span></summary><div class="detail"><div class="desc">Competition · Team lead · Oct 2025</div>I led a four-person team and coordinated the technical report for HKUST(GZ)’s inaugural mathematical modeling competition. Our team placed first in the junior division.<br><a class="textlink" href="https://github.com/Jincan-LI-HUB/HKUST-GZ-1st-MCM-Junior-Group-">Team repository</a></div></details></section>
 <section class="essays">
 <div class="heading"><h2>Essays</h2><a class="more homeonly" href="#essays">Browse writing</a></div>
 <div class="essayonly"><div class="filters"><button aria-pressed="true" data-kind="all">All</button><button aria-pressed="false" data-kind="personal">Personal essays</button><button aria-pressed="false" data-kind="poetry">Annual poems</button></div></div>
 <div id="empty" hidden>No personal essays published yet.</div>
-<div class="poem"><div class="fig">@ICON@</div><div><div class="tag">Annual poem · 29 December 2026</div><h3>First Person Plural <span lang="zh">第一人称复数</span></h3><p>This year, we kept rewriting my résumé.</p></div><div class="langs"><button data-lang="cn" lang="zh">中文</button><button data-lang="en">English</button></div></div>
+<div class="poem"><div class="fig">@ICON@</div><div><div class="titleline"><h3>First Person Plural <span lang="zh">第一人称复数</span></h3><time>29 December 2026</time></div><div class="topic">Annual poem</div><p>This year, we kept rewriting my résumé.</p></div><div class="langs"><button data-lang="cn" lang="zh">中文</button><button data-lang="en">English</button></div></div>
 </section>
 <section class="cvonly"><div class="heading"><h2>Jincan Li</h2><button onclick="window.print()">Print / Save PDF</button></div>
-<div class="cvrow"><div class="label">Education</div><section><h3>The Hong Kong University of Science and Technology (Guangzhou)</h3><small>Undergraduate · Sep 2025 to Jun 2029 (expected)</small><p>College of Education Sciences. Coursework in probability, applied statistics, linear algebra, discrete mathematics, data science and algorithm design.</p></section></div>
-<div class="cvrow"><div class="label">Interests</div><section>Statistical learning, AI agent evaluation, financial machine learning and decision-making under uncertainty.</section></div>
-<div class="cvrow"><div class="label">Projects</div><section><div><h3>Logic Circuit Synthesis</h3><p>Developed a four-leaf cut resynthesis method. My solver reduced weighted area by 9.6% on 50 public cases against Stage 1. The final team solver achieved a 22.6% reduction.</p></div><div><h3>Wealth Concentration</h3><p>Used inference, bootstrap estimation and regression diagnostics to examine a sample of 2,640 billionaires.</p></div><div><h3>Mathematical modeling</h3><p>Interpreted fan-vote simulations for MCM 2026. Led a team of four in the 2025 campus competition.</p></div><p><a href="#work">See all projects and repositories</a></p></section></div>
-<div class="cvrow"><div class="label">Experience</div><section><h3>Student Assistant · Career Center, HKUST(GZ)</h3><small>Nov 2025 to Jun 2026</small><p>Prepared and published career information on the university’s WeChat account and website.</p></section></div>
-<div class="cvrow"><div class="label">Recognition</div><section>Dean’s List, Fall 2025<br>First place, junior division, HKUST(GZ) Mathematical Modeling Competition, 2025<br>Successful Participant, Mathematical Contest in Modeling, 2026</section></div>
-<div class="cvrow"><div class="label">Methods &amp; tools</div><section>Python, LaTeX, SQL, Git, Excel and Linux. Statistical inference, hypothesis testing, regression, bootstrap estimation and model validation.</section></div>
-<div class="cvrow"><div class="label">Contact</div><section><a href="mailto:jli843@connect.hkust-gz.edu.cn">jli843@connect.hkust-gz.edu.cn</a> · <a href="https://github.com/Jincan-LI-HUB">github.com/Jincan-LI-HUB</a></section></div>
-</section></main>
+<div class="contact"><a href="mailto:jli843@connect.hkust-gz.edu.cn">jli843@connect.hkust-gz.edu.cn</a><a href="https://github.com/Jincan-LI-HUB">github.com/Jincan-LI-HUB</a></div><div class="cvrow"><h3>Education</h3><section><article><h4>The Hong Kong University of Science and Technology (Guangzhou)</h4><div class="sub">Undergraduate, College of Education Sciences · Sep 2025 – Jun 2029 (expected)</div><p>Coursework in probability, applied statistics, data structures and algorithms, discrete mathematics and linear algebra.</p></article></section></div><div class="cvrow"><h3>Interests</h3><section><article><p>Statistical learning, decision-making under uncertainty and the evaluation of AI agents for financial research.</p></article></section></div><div class="cvrow cvprojects"><h3>Selected Projects</h3><section><article><h4>Logic Circuit Synthesis</h4><div class="sub">Discrete Mathematics · Fall 2026</div><p>Developed a method for rewriting four-input subcircuits. My solver cut total weighted area by 9.6% over the Stage 1 baseline across 50 test cases. The team’s final solver incorporated this method, cut area by 22.6% against the same baseline and met all 50 delay targets.</p></article><article><h4>Chicago Food Inspections</h4><div class="sub">Data Science · Fall 2026</div><p>Compared how well two models prioritized inspections under the same workload. In a retrospective test, the top 20% of visits ranked by CatBoost captured an estimated 154 of 441 failures, compared with 137 for logistic regression.</p></article><article><h4>Wealth Concentration</h4><div class="sub">Applied Statistics · Spring 2026</div><p>Estimated a Gini coefficient of 0.549 within a sample of 2,640 billionaires and used regression and bootstrap methods to examine wealth differences within the group.</p></article><article><h4>Inferring the Audience Vote</h4><div class="sub">Mathematical Contest in Modeling · 2026</div><p>Wrote about the team’s simulations in the technical report, showing why several fan-vote distributions can explain the same elimination order.</p></article></section></div><div class="cvrow"><h3>Experience</h3><section><article><h4>Student Assistant, Career Center</h4><div class="sub">HKUST(GZ) · Nov 2025 – Jun 2026</div><p>Prepared and published career information for students on the university website and WeChat account.</p></article><article><h4>Campus Reporting</h4><div class="sub">Student Affairs Office, HKUST(GZ) · 2026</div><p>Wrote Chinese profiles of student athletes and National Scholarship recipients.</p></article></section></div><div class="cvrow"><h3>Honors</h3><section><article><p>Dean’s List, Fall 2025.<br>First place, junior division, HKUST(GZ) Mathematical Modeling Competition (2025). Led a team of four and coordinated the technical report.</p></article></section></div><div class="cvrow"><h3>Tools</h3><section><article><p>Python (pandas, NumPy, SciPy, statsmodels, Matplotlib), SQL, Git and LaTeX.</p></article></section></div></section></main>
 <footer><span>© 2026 Jincan Li</span><div><a href="https://github.com/Jincan-LI-HUB">GitHub</a><a href="mailto:jli843@connect.hkust-gz.edu.cn">Email</a></div></footer>
 <dialog aria-label="First Person Plural"><div class="readbar"><button id="exit">← Close</button><span>First Person Plural</span><div class="langs"><button data-lang="cn" lang="zh">中文</button><button data-lang="en">English</button></div></div><iframe title="Annual poem" sandbox="allow-scripts allow-modals"></iframe></dialog>
 <script>
